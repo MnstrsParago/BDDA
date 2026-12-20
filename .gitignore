@@ -1,5 +1,9 @@
+# lectures and syllabus in the course folder
+/*.pdf
+# assignment PDFs
+lab2.pdf
+# data, outputs, helper files
 data/
 out/
 .ipynb_checkpoints/
 *.html
-Lab 1_ Querying Data at Scale (1).pdf
