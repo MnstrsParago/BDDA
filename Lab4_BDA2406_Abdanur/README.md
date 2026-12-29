@@ -6,7 +6,7 @@ NYC Yellow Taxi trips for December 2023 as an external CSV table and a Parquet t
 
 ## Files
 
-- `Lab4_BDA2406_Abdanur.ipynb`: full work with code, outputs and answers for all 5 tasks
+- `Lab4_Notebook_BDA2406_Abdanur.ipynb`: full work with code, outputs and answers for all 5 tasks
 - `Lab4_Notebook_BDA2406_Abdanur.pdf`: PDF export of the notebook, the same content as the `.ipynb`
 - `Lab4_Report_BDA2406_Abdanur.pdf`: short report (2 pages) with predictions, measurements and explanations, no code
 - `task4.jpg`: Task 4 solved on paper (repetition levels)
@@ -29,6 +29,6 @@ NYC Yellow Taxi trips for December 2023 as an external CSV table and a Parquet t
    ```bash
    docker run -it --rm -p 8888:8888 -v "$PWD":/home/jovyan/work jupyter/pyspark-notebook
    ```
-3. Open the link from the terminal, go to `work/` and run `Lab4_BDA2406_Abdanur.ipynb` from top to bottom.
+3. Open the link from the terminal, go to `work/` and run `Lab4_Notebook_BDA2406_Abdanur.ipynb` from top to bottom.
 
 The `data/` folder is not in the repo because of its size.
